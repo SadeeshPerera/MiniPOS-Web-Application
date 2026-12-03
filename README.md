@@ -7,7 +7,7 @@ MiniPOS is a web-based Point of Sale (POS) and inventory management system built
 - POS terminal with product search by ID or name and category filtering (All, Beverages, Snacks).
 - Real-time stock deduction on checkout using MySQL transactions and row locking to prevent overselling.
 - 80mm thermal receipt preview and print layout using CSS `@media print`.
-- Inventory management view to track stock levels and add new products to MySQL with local image support.
+- Inventory management for adding and tracking products
 - Dashboard with Chart.js charts for sales traffic and category breakdown.
 - Session-based user registration and login using `password_hash()`, `password_verify()`, and prepared statements.
 
